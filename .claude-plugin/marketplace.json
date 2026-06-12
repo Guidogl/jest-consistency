@@ -1,0 +1,22 @@
+{
+  "name": "jest-consistency",
+  "owner": {
+    "name": "guidogl",
+    "email": "guidogl@gip.ventures"
+  },
+  "metadata": {
+    "description": "Write and review Jest tests with mock and async discipline \u2014 hoisting-safe jest.mock, clear/reset/restore chosen deliberately, every promise awaited.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "jest-consistency",
+      "description": "Write and review Jest tests with mock and async discipline \u2014 hoisting-safe jest.mock, clear/reset/restore chosen deliberately, every promise awaited.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    }
+  ]
+}
